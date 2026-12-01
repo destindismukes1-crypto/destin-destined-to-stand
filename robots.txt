@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://destindismukes1-crypto.github.io/destin-destined-to-stand/sitemap.xml
